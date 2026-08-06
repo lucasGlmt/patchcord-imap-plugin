@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "kind": "plugin",
+  "id": "fr.glmtsolutions.patchcord-imap-plugin",
+  "version": "0.1.0",
+  "protocolVersion": 2,
+  "permissions": [
+    "network.outbound"
+  ],
+  "executables": {
+    "darwin-arm64": "binaries/darwin-arm64/plugin"
+  }
+}
